@@ -1,0 +1,12 @@
+body { background: #f0f5f4; color: #203b39; font-family: Arial, sans-serif; }
+.navbar { background: #174e49 !important; padding: 16px 24px !important; flex-wrap: wrap; }
+.navbar a { text-decoration: none; } .navbar .d-flex { flex-wrap: wrap; }
+.container { background: white; padding: 28px; border-radius: 12px; box-shadow: 0 3px 16px #173b3910; margin-bottom: 30px; overflow-x: auto; }
+h3 { font-weight: 700; margin-bottom: 20px; } .form-label, label { font-weight: 600; margin-bottom: 5px; }
+.form-control, .form-select { border-radius: 7px; padding: 9px 12px; }
+.btn-primary { background: #176b62; border-color: #176b62; } .btn-primary:hover { background: #124e48; border-color: #124e48; }
+.table th { background: #e1efec; color: #174e49; } .table td, .table th { padding: 12px; }
+.card { border: 1px solid #dce8e5; border-radius: 10px; }
+.status { display: inline-block; padding: 5px 10px; border-radius: 6px; font-size: 12px; font-weight: bold; }
+.PENDING { background: #fff0c2; color: #805900; } .ACCEPTED { background: #d9f4e3; color: #17643b; } .REJECTED { background: #fce0e0; color: #a12222; }
+@media (max-width: 650px) { .container { padding: 16px; } form.d-flex { flex-wrap: wrap; } }
