@@ -42,7 +42,7 @@ public List<Event> findAll() {
         if (keyword == null || keyword.isBlank()) {
             list = events.findAll(sort);
       } else {
-            list = events.findByTitleContaining(keyword, keyword, sort);
+            list = events.findByTitleContainingIgnoreCaseOrLocationContainingIgnoreCase(keyword, keyword, sort);
       
       
         }
